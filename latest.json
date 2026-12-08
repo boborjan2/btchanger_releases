@@ -1,0 +1,8 @@
+{
+ "saabextra_diag": {
+  "file": "diag/saabextra_diag.3.3.4.fw",
+  "sha256": "cd3459adcfb056e0979270755785cce2abcd170ab9b0723bf649159dd3ce578b",
+  "size": 1511440,
+  "version": "3.3.4"
+ }
+}
